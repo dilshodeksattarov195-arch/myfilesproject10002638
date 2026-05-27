@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "authrncrypt",
+        "uuid": 949680,
+        "checksum": "0pv6oe"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
